@@ -1,5 +1,7 @@
 # Open Roads
 
+![Open Roads screenshot](screenshot.jpg)
+
 Open Roads is an endless driving zen game. It is a rebranded build of the
 Slow Roads v2.4.2 web build, served as "Open Roads".
 
