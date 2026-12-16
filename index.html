@@ -1,17 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Open Roads</title>
-  <meta http-equiv="refresh" content="0; url=https://openroads-7h8ykz.freebuff.site/">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open Roads — endless driving zen</title>
+  <meta name="description" content="Open Roads: a free, endless, procedurally generated driving experience in your browser." />
   <style>
-    body { font-family: system-ui, sans-serif; background: #0b0f1a; color: #e6eaf2; display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0; }
-    a { color: #5b8def; }
+    :root { --bg:#0b0f1a; --fg:#e6eaf2; --muted:#9aa3b2; --accent:#5b8def; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--fg); }
+    .hero { max-width: 960px; margin: 0 auto; padding: 48px 24px; text-align: center; }
+    h1 { font-size: 3rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .tag { color: var(--muted); font-size: 1.1rem; margin: 0 0 24px; }
+    .shot { width: 100%; max-width: 800px; border-radius: 12px; box-shadow: 0 20px 60px rgba(0,0,0,.5); }
+    .cta { display: inline-block; margin: 24px 8px 0; padding: 12px 24px; border-radius: 8px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; }
+    .cta.secondary { background: transparent; border: 1px solid var(--accent); color: var(--accent); }
+    .links { margin-top: 32px; color: var(--muted); font-size: .95rem; }
+    .links a { color: var(--accent); }
+    footer { text-align: center; padding: 32px 24px; color: var(--muted); font-size: .85rem; border-top: 1px solid #1c2333; }
   </style>
 </head>
 <body>
-  <p>Redirecting to <a href="https://openroads-7h8ykz.freebuff.site/">Open Roads</a>&hellip;</p>
-  <script>window.location.replace("https://openroads-7h8ykz.freebuff.site/");</script>
+  <main class="hero">
+    <h1>Open Roads</h1>
+    <p class="tag">An endless, zen driving experience in your browser.</p>
+    <img class="shot" src="screenshot.jpg" alt="Open Roads gameplay screenshot" />
+    <div>
+      <a class="cta" href="https://openroads-7h8ykz.freebuff.site/">Play the game</a>
+      <a class="cta secondary" href="https://www.buymeacoffee.com/arpitgoswami">Buy me a coffee</a>
+    </div>
+    <p class="links">
+      <a href="https://openroads-7h8ykz.freebuff.site/stats">Page-view stats</a> ·
+      <a href="https://openroads-7h8ykz.freebuff.site/privacy">Privacy</a> ·
+      <a href="https://github.com/arpitgoswami/openroads">Source on GitHub</a>
+    </p>
+  </main>
+  <footer>
+    Open Roads is a rebranded build of Slow Roads v2.4.2. Game assets by Anslo, subject to their original license.
+  </footer>
 </body>
 </html>

@@ -2,12 +2,13 @@
 
 ![Open Roads screenshot](screenshot.jpg)
 
-Open Roads is an endless driving zen game. It is a rebranded build of the
-Slow Roads v2.4.2 web build, served as "Open Roads".
+**Open Roads** is an endless, zen driving experience in your browser. It is a
+rebranded build of the Slow Roads v2.4.2 web build, served as "Open Roads".
 
-- Live game: https://openroads-7h8ykz.freebuff.site
-- Page-view stats: https://openroads-7h8ykz.freebuff.site/stats
-- Privacy: https://openroads-7h8ykz.freebuff.site/privacy
+- **Live game:** https://openroads-7h8ykz.freebuff.site
+- **Page-view stats:** https://openroads-7h8ykz.freebuff.site/stats
+- **Privacy:** https://openroads-7h8ykz.freebuff.site/privacy
+- **GitHub Pages (project page):** https://arpitgoswami.github.io/openroads/
 
 ## Support
 
@@ -18,6 +19,6 @@ https://www.buymeacoffee.com/arpitgoswami
 
 This repository is released under the MIT License. See `LICENSE`.
 
-The game assets and engine are based on Slow Roads by Anslo and are subject
-to their original license. This project keeps the game unchanged and only
+The game assets and engine are based on Slow Roads by Anslo and are subject to
+their original license. This project keeps the game unchanged and only
 rebrands the title and removes store/Steam marketing.
